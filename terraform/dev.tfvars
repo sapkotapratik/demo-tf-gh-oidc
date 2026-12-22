@@ -1,7 +1,7 @@
 
 environment         = "dev"
 location            = "Central India"
-resource_group_name = "az-rg-pratik-dev1"
+resource_group_name = "az-rg-demo-rc"
 
 tags = {
   project = "azure-tf-project"
